@@ -84,7 +84,7 @@
     "lexure": "^0.17.0",
     "limax": "^4.2.3",
     "lodash": "^4.17.21",
-    "mongodb": "^6.21.0",
+    "mongodb": "^7.0.0",
     "prism": "^4.1.2",
     "prisma-json-types-generator": "^3.6.2",
     "skia-canvas": "^2.0.2",
