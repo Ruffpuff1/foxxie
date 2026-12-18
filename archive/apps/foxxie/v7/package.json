@@ -64,7 +64,7 @@
     "ioredis": "^5.10.1",
     "lexure": "^0.17.0",
     "lodash": "^4.17.21",
-    "mongodb": "^6.21.0",
+    "mongodb": "^7.0.0",
     "saslprep": "^1.0.3",
     "skia-canvas": "^1.0.1",
     "typeorm": "^0.3.28",
